@@ -1,6 +1,6 @@
 # TMEM16-Fatty-Acids-CG
 
-Coarse-grained molecular dynamics simulations of TMEM16A with arachidonic acid (AA) or stearic acid (SA) in POPC and minimal cytoplasmic (CYTO^{+}, Doktorova et al. 2024) membranes. The repository covers starting/ending structure and simulation parameters for eight membrane conditions with three replicas each. 
+Coarse-grained molecular dynamics simulations of TMEM16A with arachidonic acid (AA) or stearic acid (SA) in POPC and minimal cytoplasmic (CYTO+, Doktorova et al. 2024) membranes. The repository covers starting/ending structure and simulation parameters for eight membrane conditions with three replicas each. 
 
 ## Simulation inputs
 
