@@ -1,0 +1,357 @@
+; This gromacs .mdp file was generated
+; as /media/twoTB/lisaz/TMEM16A/TMEM16A_WESTPA/CHARMM-output3/charmm-gui-6872765445/gromacs/seg_04_NPT_EQ.mdp
+; by /media/twoTB/lisaz/TMEM16A/TMEM16A_WESTPA/CHARMM-output3/charmm-gui-6872765445/gromacs/dynamics-parameter-generation.py
+; on 2026-01-18 19:42:15.311798
+
+; input handling
+gen-vel                  = no
+continuation             = yes
+
+; integration
+integrator               = md
+dt                       = 0.002
+nsteps                   = 50000
+tinit                    = 200.0
+mass-repartition-factor  = 1
+
+; bonded interactions
+constraints              = h-bonds
+constraint-algorithm     = lincs
+lincs-order              = 4
+lincs-iter               = 1
+
+; neighbor searching
+cutoff-scheme            = Verlet
+nstlist                  = 20
+pbc                      = xyz
+
+; electrostatics
+coulombtype              = PME
+pme-order                = 4
+fourierspacing           = 0.12
+rcoulomb                 = 1.2
+
+; Van der Waals
+vdwtype                  = cut-off
+vdw-modifier             = force-switch
+rvdw-switch              = 1
+rvdw                     = 1.2
+
+; restraints
+define                   = -DPOSRES -DPOSRES_FC_BB=2000 -DPOSRES_FC_SC=1000 -DPOSRES_FC_POPC=80 -DPOSRES_FC_SOD=80 -DPOSRES_FC_CLA=80 -DPOSRES_FC_TIP3=80
+
+; thermostat
+tcoupl                   = v-rescale
+tc_grps                  = System
+tau-t                    = 1
+ref-t                    = 310.15
+
+; barostat
+pcoupl                   = c-rescale
+pcoupltype               = semiisotropic
+tau-p                    = 5
+ref-p                    = 1.01325 1.01325
+compressibility          = 4.5e-05 4.5e-05
+refcoord-scaling         = com
+
+; output control; frequencies in steps
+nstlog                   = 5000
+nstenergy                = 5000
+nstxout-compressed       = 5000
+
+
+
+pull 			= yes
+pull-ngroups 		= 26
+pull-ncoords		= 26 ; 7 coordination sites for each upper calcium (2 total); 6 coordination sites for each lower calcium (2 total) 
+
+pull-group1-name	= CAL1 ; lower calcium of subunit 1
+pull-group2-name        = CAL2 ; upper calcium of subunit 1
+pull-group3-name        = CAL3 ; lower calcium of subunit 2
+pull-group4-name        = CAL4 ; upper calcium of subunit 2
+pull-group5-name        = r646_OD1
+pull-group6-name        = r647_OD1
+pull-group7-name        = r650_OE1
+pull-group8-name        = r650_OE2
+pull-group9-name        = r698_OE1
+pull-group10-name        = r734_OD1
+pull-group11-name        = r734_OD2
+pull-group12-name        = r701_OE1
+pull-group13-name        = r701_OE2
+pull-group14-name        = r730_OE1
+pull-group15-name        = r730_OE2
+pull-group16-name        = r1646_OD1
+pull-group17-name        = r1647_OD1
+pull-group18-name        = r1650_OE1
+pull-group19-name        = r1650_OE2
+pull-group20-name        = r1698_OE1
+pull-group21-name        = r1734_OD1
+pull-group22-name        = r1734_OD2
+pull-group23-name        = r1701_OE1
+pull-group24-name        = r1701_OE2
+pull-group25-name        = r1730_OE1
+pull-group26-name        = r1730_OE2
+
+pull-coord1-groups      = 1 7
+pull-coord1-type        = umbrella
+pull-coord1-geometry    = distance
+pull-coord1-dim         = Y Y Y
+pull-coord1-start       = no
+pull-coord1-init        = 0.2664189338684082
+pull-coord1-rate        = 0.0
+pull-coord1-k           = 1000
+
+
+pull-coord2-groups      = 1 8
+pull-coord2-type        = umbrella
+pull-coord2-geometry    = distance
+pull-coord2-dim         = Y Y Y
+pull-coord2-start       = no
+pull-coord2-init        = 0.23218722343444825
+pull-coord2-rate        = 0.0
+pull-coord2-k           = 1000
+
+
+pull-coord3-groups      = 1 9
+pull-coord3-type        = umbrella
+pull-coord3-geometry    = distance
+pull-coord3-dim         = Y Y Y
+pull-coord3-start       = no
+pull-coord3-init        = 0.22680811882019045
+pull-coord3-rate        = 0.0
+pull-coord3-k           = 1000
+
+
+pull-coord4-groups      = 1 14
+pull-coord4-type        = umbrella
+pull-coord4-geometry    = distance
+pull-coord4-dim         = Y Y Y
+pull-coord4-start       = no
+pull-coord4-init        = 0.2283942699432373
+pull-coord4-rate        = 0.0
+pull-coord4-k           = 1000
+
+
+pull-coord5-groups      = 1 10
+pull-coord5-type        = umbrella
+pull-coord5-geometry    = distance
+pull-coord5-dim         = Y Y Y
+pull-coord5-start       = no
+pull-coord5-init        = 0.23625264167785645
+pull-coord5-rate        = 0.0
+pull-coord5-k           = 1000
+
+
+pull-coord6-groups      = 1 11
+pull-coord6-type        = umbrella
+pull-coord6-geometry    = distance
+pull-coord6-dim         = Y Y Y
+pull-coord6-start       = no
+pull-coord6-init        = 0.23765976428985597
+pull-coord6-rate        = 0.0
+pull-coord6-k           = 1000
+
+
+pull-coord7-groups      = 1 12
+pull-coord7-type        = umbrella
+pull-coord7-geometry    = distance
+pull-coord7-dim         = Y Y Y
+pull-coord7-start       = no
+pull-coord7-init        = 0.24471819400787354
+pull-coord7-rate        = 0.0
+pull-coord7-k           = 1000
+
+
+pull-coord8-groups      = 2 5
+pull-coord8-type        = umbrella
+pull-coord8-geometry    = distance
+pull-coord8-dim         = Y Y Y
+pull-coord8-start       = no
+pull-coord8-init        = 0.22305779457092287
+pull-coord8-rate        = 0.0
+pull-coord8-k           = 1000
+
+
+pull-coord9-groups      = 2 12
+pull-coord9-type        = umbrella
+pull-coord9-geometry    = distance
+pull-coord9-dim         = Y Y Y
+pull-coord9-start       = no
+pull-coord9-init        = 0.23655126094818116
+pull-coord9-rate        = 0.0
+pull-coord9-k           = 1000
+
+
+pull-coord10-groups      = 2 13
+pull-coord10-type        = umbrella
+pull-coord10-geometry    = distance
+pull-coord10-dim         = Y Y Y
+pull-coord10-start       = no
+pull-coord10-init        = 0.23530824184417726
+pull-coord10-rate        = 0.0
+pull-coord10-k           = 1000
+
+
+pull-coord11-groups      = 2 14
+pull-coord11-type        = umbrella
+pull-coord11-geometry    = distance
+pull-coord11-dim         = Y Y Y
+pull-coord11-start       = no
+pull-coord11-init        = 0.24684343338012696
+pull-coord11-rate        = 0.0
+pull-coord11-k           = 1000
+
+
+pull-coord12-groups      = 2 15
+pull-coord12-type        = umbrella
+pull-coord12-geometry    = distance
+pull-coord12-dim         = Y Y Y
+pull-coord12-start       = no
+pull-coord12-init        = 0.23068127632141114
+pull-coord12-rate        = 0.0
+pull-coord12-k           = 1000
+
+
+pull-coord13-groups      = 2 6
+pull-coord13-type        = umbrella
+pull-coord13-geometry    = distance
+pull-coord13-dim         = Y Y Y
+pull-coord13-start       = no
+pull-coord13-init        = 0.22423534393310549
+pull-coord13-rate        = 0.0
+pull-coord13-k           = 1000
+
+
+pull-coord14-groups      = 3 18
+pull-coord14-type        = umbrella
+pull-coord14-geometry    = distance
+pull-coord14-dim         = Y Y Y
+pull-coord14-start       = no
+pull-coord14-init        = 0.2664189338684082
+pull-coord14-rate        = 0.0
+pull-coord14-k           = 1000
+
+
+pull-coord15-groups      = 3 19
+pull-coord15-type        = umbrella
+pull-coord15-geometry    = distance
+pull-coord15-dim         = Y Y Y
+pull-coord15-start       = no
+pull-coord15-init        = 0.23218722343444825
+pull-coord15-rate        = 0.0
+pull-coord15-k           = 1000
+
+
+pull-coord16-groups      = 3 20
+pull-coord16-type        = umbrella
+pull-coord16-geometry    = distance
+pull-coord16-dim         = Y Y Y
+pull-coord16-start       = no
+pull-coord16-init        = 0.22680811882019045
+pull-coord16-rate        = 0.0
+pull-coord16-k           = 1000
+
+
+pull-coord17-groups      = 3 25
+pull-coord17-type        = umbrella
+pull-coord17-geometry    = distance
+pull-coord17-dim         = Y Y Y
+pull-coord17-start       = no
+pull-coord17-init        = 0.2283942699432373
+pull-coord17-rate        = 0.0
+pull-coord17-k           = 1000
+
+
+pull-coord18-groups      = 3 21
+pull-coord18-type        = umbrella
+pull-coord18-geometry    = distance
+pull-coord18-dim         = Y Y Y
+pull-coord18-start       = no
+pull-coord18-init        = 0.23625264167785645
+pull-coord18-rate        = 0.0
+pull-coord18-k           = 1000
+
+
+pull-coord19-groups      = 3 22
+pull-coord19-type        = umbrella
+pull-coord19-geometry    = distance
+pull-coord19-dim         = Y Y Y
+pull-coord19-start       = no
+pull-coord19-init        = 0.23765976428985597
+pull-coord19-rate        = 0.0
+pull-coord19-k           = 1000
+
+
+pull-coord20-groups      = 3 23
+pull-coord20-type        = umbrella
+pull-coord20-geometry    = distance
+pull-coord20-dim         = Y Y Y
+pull-coord20-start       = no
+pull-coord20-init        = 0.24471819400787354
+pull-coord20-rate        = 0.0
+pull-coord20-k           = 1000
+
+
+pull-coord21-groups      = 4 16
+pull-coord21-type        = umbrella
+pull-coord21-geometry    = distance
+pull-coord21-dim         = Y Y Y
+pull-coord21-start       = no
+pull-coord21-init        = 0.22305779457092287
+pull-coord21-rate        = 0.0
+pull-coord21-k           = 1000
+
+
+pull-coord22-groups      = 4 23
+pull-coord22-type        = umbrella
+pull-coord22-geometry    = distance
+pull-coord22-dim         = Y Y Y
+pull-coord22-start       = no
+pull-coord22-init        = 0.23655126094818116
+pull-coord22-rate        = 0.0
+pull-coord22-k           = 1000
+
+
+pull-coord23-groups      = 4 24
+pull-coord23-type        = umbrella
+pull-coord23-geometry    = distance
+pull-coord23-dim         = Y Y Y
+pull-coord23-start       = no
+pull-coord23-init        = 0.23530824184417726
+pull-coord23-rate        = 0.0
+pull-coord23-k           = 1000
+
+
+pull-coord24-groups      = 4 25
+pull-coord24-type        = umbrella
+pull-coord24-geometry    = distance
+pull-coord24-dim         = Y Y Y
+pull-coord24-start       = no
+pull-coord24-init        = 0.24684343338012696
+pull-coord24-rate        = 0.0
+pull-coord24-k           = 1000
+
+
+pull-coord25-groups      = 4 26
+pull-coord25-type        = umbrella
+pull-coord25-geometry    = distance
+pull-coord25-dim         = Y Y Y
+pull-coord25-start       = no
+pull-coord25-init        = 0.23068127632141114
+pull-coord25-rate        = 0.0
+pull-coord25-k           = 1000
+
+
+pull-coord26-groups      = 4 17
+pull-coord26-type        = umbrella
+pull-coord26-geometry    = distance
+pull-coord26-dim         = Y Y Y
+pull-coord26-start       = no
+pull-coord26-init        = 0.22423534393310549
+pull-coord26-rate        = 0.0
+pull-coord26-k           = 1000
+
+
+; Output
+pull-nstxout            = 100
+pull-nstfout            = 100

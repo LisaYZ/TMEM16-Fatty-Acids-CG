@@ -1,0 +1,23 @@
+#include "toppar/charmm36-jul2021.ff/forcefield.itp"
+#include "toppar/PROTEIN_0.itp"
+#include "toppar/PROTEIN_1.itp"
+#include "toppar/CAL.itp"
+#include "toppar/POPC.itp"
+;#include "toppar/AADR.itp"
+#include "toppar/AAD.itp"
+#include "toppar/TIP3.itp"
+#include "toppar/SOD.itp"
+#include "toppar/CLA.itp"
+
+[ system ]
+TMEM16A POPC/AAD backmapped (CG2AT aligned), capped, TC1C2P numbering
+
+[ molecules ]
+PROTEIN_0   1
+PROTEIN_1   1
+CA          4
+POPC        597
+AAD         50
+TIP3P       86896
+NA          255
+CL          239

@@ -1,0 +1,10 @@
+[ moleculetype ]
+CL          1
+
+[ atoms ]
+     1        CLA   1      CL     CL      1    -1.000000    35.4500
+
+#ifdef POSRES
+[ position_restraints ]
+     1     1    POSRES_FC_CLA    POSRES_FC_CLA    POSRES_FC_CLA
+#endif

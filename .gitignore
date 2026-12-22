@@ -17,8 +17,6 @@ __pycache__/
 .env
 .DS_Store
 
-!Simulation_Data/*/REP*/prod.tpr
-
 # Editor swap and backup files
 *.swp
 *.swo
