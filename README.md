@@ -6,7 +6,7 @@ Coarse-grained molecular dynamics simulations of fatty acids in simple/POPC and 
 
 ## Simulation inputs
 
-- [Simulation_Data](Simulation_Data/): initial and final coordinates, system topology, martinized protein parameters, and binary system topology and simulation input file (tpr).
+- [Simulation_Data](Simulation_Data/): initial and final coordinates, system topology, and martinized protein parameters for each replicate in each simulation condition.
 - [Simulation_Parameters/MDP](Simulation_Parameters/MDP/): miniminization, equilibration, and production input.
 - [System_Build](System_Build/): scripts for martinizing the all-atom structure, and martini force field parameters used in the simulations.
 
