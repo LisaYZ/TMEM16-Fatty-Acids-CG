@@ -5,7 +5,11 @@
 *.cpt
 *.log
 *.npy
+!Raw_Data/contact_overtime/*_count_REP*.npy
+!Raw_Data/density_profile/*_polygon_lower.npy
+!Raw_Data/density_heatmap/*/polygon_upper.npy
 *.npz
+!Raw_Data/*/*_plot.npz
 *.pkl
 __pycache__/
 .ipynb_checkpoints/
@@ -13,7 +17,7 @@ __pycache__/
 .env
 .DS_Store
 
-!simulation_data/*/REP*/prod.tpr
+!Simulation_Data/*/REP*/prod.tpr
 
 # Editor swap and backup files
 *.swp

@@ -1,0 +1,6 @@
+# Inputs for the plotting notebooks
+
+- `contact_overtime/`: POPC AAD and STA contact counts by replica, sampled every 5 ns.
+- `pip2_titration/`: the original results pickle and a CSV export of its 48 site measurements (16 replicas × 3 sites, cutoff <8 Å). The plot reads CSV. Cyto+ 5% PIP2 REP2 and REP3 are unavailable, not zeros. Only REP1 contributes at that condition.
+- `*_coords.npy` and `density_profile/`: COO coordinates in Å, lower leaflet polygons, and per-replica box dimensions, frame and lipid counts. Both XY ratio masks and profiles use the frame counts corresponding to these arrays. AAD totals are 60,006 (CYTO) and 120,021 (POPC); the archived ratio plot used different counts, so the masks can differ.
+- `density_heatmap/`: original AAD upper and lower count grids (indices 0–2), upper polygons, and `metadata.csv`. The lower polygons are shared with `density_profile/`. The box dimensions in Å come from REP1 `eq.gro`. Historical frame totals are from the archived heatmap notebook's printed output (AAD: 54,241 CYTO and 60,006 POPC). They reproduce its reported leaflet masking fractions. These are not the current coordinate-array frame totals. Confirm the original sampling windows before publication.

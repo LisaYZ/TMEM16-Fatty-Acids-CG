@@ -196,9 +196,8 @@ def initialize(outdir):
     if not os.path.exists(OUTDIR):
         os.makedirs(OUTDIR)
 
-    params = Path(script_path).parent / 'simulation_parameters'
     files = Path(OUTDIR) / 'files'
-    shutil.copytree(params / 'Martini_files/martini_v300', files / 'martini_v300')
+    shutil.copytree(Path(script_path) / 'Martini_files/martini_v300', files / 'martini_v300')
     # genion requires a TPR. No dynamics are run.
     (files / 'ions.mdp').write_text('integrator = md\nnsteps = 0\ncontinuation = yes\n')
 
