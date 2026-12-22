@@ -1,0 +1,25 @@
+upload_replica,source_replica,snapshot,protein_include,absolute_include,SAP2,total_lipids,lower_lipids,alignedXY_pdb,alignedXY_xtc_first_last_us,alignedXY_1_xtc_first_last_us,matrix_pair,mdp_prot,densmap_polygon_lower
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent/REP1,cyto+_AAD_5_percent/REP1,last.gro,protein.itp,False,0,1887,791,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent/REP2,cyto+_AAD_5_percent/REP2,last.gro,protein.itp,False,0,1890,794,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent/REP3,cyto+_AAD_5_percent/REP3,last.gro,protein.itp,False,0,1899,800,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent_PIP2_1_percent/REP1,cyto+_AAD_PIP2_1_percent/REP1,last.gro,protein.itp,False,15,1887,790,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent_PIP2_1_percent/REP2,cyto+_AAD_PIP2_1_percent/REP2,last.gro,protein.itp,False,15,1889,793,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent_PIP2_1_percent/REP3,cyto+_AAD_PIP2_1_percent/REP3,last.gro,protein.itp,False,15,1882,788,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent_PIP2_5_percent/REP1,cyto+_AAD_PIP2_5_percent/REP1,last.gro,protein.itp,False,39,1886,790,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent_PIP2_5_percent/REP2,cyto+_AAD_PIP2_5_percent/REP2,last.gro,protein.itp,False,39,1891,792,True,0..6.826,-,False,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_AA_5_percent_PIP2_5_percent/REP3,cyto+_AAD_PIP2_5_percent/REP3,last.gro,protein.itp,False,39,1889,793,True,0..6.74,-,False,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_SA_5_percent/REP1,cyto+_STA_5_percent_rebuilt_with_asym/REP1,last.gro,protein.itp,False,0,1887,793,True,0..10,-,NA,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_SA_5_percent/REP2,cyto+_STA_5_percent_rebuilt_with_asym/REP2,last.gro,protein.itp,False,0,1885,791,True,0..10,-,NA,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/CYTO_SA_5_percent/REP3,cyto+_STA_5_percent_rebuilt_with_asym/REP3,last.gro,protein.itp,False,0,1880,788,True,0..10,-,NA,em.mdp eq.mdp md.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent/REP1,POPC_AAD_5_percent_sim5OYB/REP1,last.gro,protein_CA.itp,False,0,1432,705,True,0..20,0..20,True,em.mdp eq.mdp md.mdp md_cont.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent/REP2,POPC_AAD_5_percent_sim5OYB/REP2,last.gro,protein_CA.itp,False,0,1429,700,True,0..20,0..20,True,em.mdp eq.mdp md.mdp md_cont.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent/REP3,POPC_AAD_5_percent_sim5OYB/REP3,last.gro,protein_CA.itp,False,0,1427,700,True,0..20,0..20,True,em.mdp eq.mdp md.mdp md_cont.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent_PIP2_1_percent/REP1,POPC_AAD_and_PIP2_5_percent_sim5OYB/REP1,last.gro,protein_CA.itp,False,8,1432,704,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,False
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent_PIP2_1_percent/REP2,POPC_AAD_and_PIP2_5_percent_sim5OYB/REP2,last.gro,protein_CA.itp,False,8,1425,699,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,False
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent_PIP2_1_percent/REP3,POPC_AAD_and_PIP2_5_percent_sim5OYB/REP3,last.gro,protein_CA.itp,False,8,1429,703,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,False
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent_PIP2_5_percent/REP1,POPC_AAD_5_percent_PIP2_5_percent_sim5OYB/REP1,run_200.gro,protein_CA.noelastic.itp,True,70,1427,700,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,False
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent_PIP2_5_percent/REP2,POPC_AAD_5_percent_PIP2_5_percent_sim5OYB/REP2,run_200.gro,protein_CA.itp,False,70,1433,705,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,False
+NATCOMMUN_UPLOADED_FILES/POPC_AA_5_percent_PIP2_5_percent/REP3,POPC_AAD_5_percent_PIP2_5_percent_sim5OYB/REP3,run_200.gro,protein_CA.itp,False,70,1428,701,True,0..20,-,True,em.mdp eq.mdp md.mdp md_short.mdp,False
+NATCOMMUN_UPLOADED_FILES/POPC_SA_5_percent/REP1,POPC_STA_5_percent_sim5OYB/REP1,last.gro,protein_CA.itp,False,0,1427,700,True,0..40,0..20,NA,em.mdp eq.mdp md.mdp md_cont.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/POPC_SA_5_percent/REP2,POPC_STA_5_percent_sim5OYB/REP2,last.gro,protein_CA.itp,False,0,1427,700,True,0..40,0..20,NA,em.mdp eq.mdp md.mdp md_cont.mdp md_short.mdp,True
+NATCOMMUN_UPLOADED_FILES/POPC_SA_5_percent/REP3,POPC_STA_5_percent_sim5OYB/REP3,last.gro,protein_CA.itp,False,0,1427,700,True,0..40,0..20,NA,em.mdp eq.mdp md.mdp md_cont.mdp md_short.mdp,True

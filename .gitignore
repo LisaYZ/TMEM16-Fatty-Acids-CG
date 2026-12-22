@@ -1,0 +1,14 @@
+*.xtc
+*.trr
+*.tpr
+*.edr
+*.cpt
+*.log
+*.npy
+*.npz
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
