@@ -1,10 +1,10 @@
-#include "../../../System_Build/Martini_files/martini_v300/martini_v3.0.0.itp"
-#include "../../../System_Build/Martini_files/martini_v300/martini_v3.0.0_ions_v1.itp"
-#include "../../../System_Build/Martini_files/martini_v300/martini_v3.0.0_solvents_v1.itp"
-#include "../../../System_Build/Martini_files/martini_v300/martini_v3.0.0_phospholipids_v1.itp"
-#include "../../../System_Build/Martini_files/martini_v300/martini_v3.0_phosphoinositides_v1.0.itp"
-#include "../../../System_Build/Martini_files/martini_v300/arachidonic_acid_v1.0.bartender.itp"
-#include "../../../System_Build/Martini_files/martini_v300/stearic_acid_v1.0.bartender.itp"
+#include "../../../../System_Build/Martini_files/martini_v300/martini_v3.0.0.itp"
+#include "../../../../System_Build/Martini_files/martini_v300/martini_v3.0.0_ions_v1.itp"
+#include "../../../../System_Build/Martini_files/martini_v300/martini_v3.0.0_solvents_v1.itp"
+#include "../../../../System_Build/Martini_files/martini_v300/martini_v3.0.0_phospholipids_v1.itp"
+#include "../../../../System_Build/Martini_files/martini_v300/martini_v3.0_phosphoinositides_v1.0.itp"
+#include "../../../../System_Build/Martini_files/martini_v300/arachidonic_acid_v1.0.bartender.itp"
+#include "../../../../System_Build/Martini_files/martini_v300/stearic_acid_v1.0.bartender.itp"
 #include "protein_CA.itp"
 
 
