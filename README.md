@@ -1,6 +1,6 @@
 # TMEM16-Fatty-Acids-CG
 
-Coarse-grained molecular dynamics simulations of TMEM16A with arachidonic acid (AA) or stearic acid (SA) in POPC and cytoplasmic-like (CYTO) membranes. The repository covers eight membrane conditions with three replicas each. The AA systems include nominal PIP₂ concentrations of 0%, 1%, and 5%.
+Coarse-grained molecular dynamics simulations of TMEM16A with arachidonic acid (AA) or stearic acid (SA) in POPC and minimal cytoplasmic (CYTO+) membranes. The repository covers starting/ending structure and simulation parameters for eight membrane conditions with three replicas each. 
 
 ## Reproduce the figures
 
@@ -15,7 +15,6 @@ Open [SCRIPTS/Plotting](SCRIPTS/Plotting/) in Jupyter and run each notebook from
 
 The calculation scripts are in [SCRIPTS/Data_Processing](SCRIPTS/Data_Processing/). Recalculating density maps and profiles requires additional coordinate arrays that are not included in Git. See [Raw_Data/README.md](Raw_Data/README.md) for input details and sampling notes.
 
-**Current coverage:** The CYTO 5% PIP₂ titration results include only REP1. REP2 and REP3 are missing, not zero.
 
 ## Simulation inputs
 
@@ -25,6 +24,4 @@ The calculation scripts are in [SCRIPTS/Data_Processing](SCRIPTS/Data_Processing
 
 ## Build a system
 
-From `System_Build/`, run the command for the desired condition in [build_system.txt](System_Build/build_system.txt). The commands target REP1 by default. Use a new output directory (`-o`) for each build.
-
-The builder uses GROMACS, PDB2PQR, MemEmbed, and martinize2. It stops after neutralization and index generation; it does not run minimization, equilibration, or production dynamics.
+From `System_Build/`, run the command for the desired condition in [build_system.txt](System_Build/build_system.txt). 
