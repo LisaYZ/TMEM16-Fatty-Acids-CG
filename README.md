@@ -12,7 +12,7 @@ Coarse-grained molecular dynamics simulations of fatty acids in simple/POPC and 
 
 ## Build a system
 
-From `System_Build/`, run the command for the desired condition in [build_system.txt](System_Build/build_system.txt). 
+From `System_Build/`, run the command for the specific condition in [build_system.txt](System_Build/build_system.txt). 
 
 ## Reproduce the figures
 
