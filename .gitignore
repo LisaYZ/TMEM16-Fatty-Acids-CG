@@ -12,3 +12,5 @@ __pycache__/
 .venv/
 .env
 .DS_Store
+
+!simulation_data/*/REP*/prod.tpr

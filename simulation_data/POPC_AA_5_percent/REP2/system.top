@@ -1,0 +1,25 @@
+#include "files/martini_v300/martini_v3.0.0.itp"
+#include "files/martini_v300/martini_v3.0.0_ions_v1.itp"
+#include "files/martini_v300/martini_v3.0.0_solvents_v1.itp"
+#include "files/martini_v300/martini_v3.0.0_phospholipids_v1.itp"
+#include "files/martini_v300/martini_v3.0_phosphoinositides_v1.0.itp"
+#include "files/martini_v300/arachidonic_acid_v1.0.bartender.itp"
+#include "files/martini_v300/stearic_acid_v1.0.bartender.itp"
+#include "protein_CA.itp"
+
+
+[ system ]
+; name
+Protein in INSANE! Membrane UpperLeaflet>POPC:AAD=19.0:1.0 LowerLeaflet>POPC:AAD=19.0:1.0
+
+[ molecules ]
+; name  number
+Protein	1
+POPC           693
+AAD             36
+POPC           665
+AAD             35
+W           51411
+NA               37
+NA             566
+CL             566

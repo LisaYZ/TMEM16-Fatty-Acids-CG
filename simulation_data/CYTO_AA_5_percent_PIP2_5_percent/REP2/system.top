@@ -1,0 +1,43 @@
+#include "files/martini_v300/martini_v3.0.0.itp"
+#include "files/martini_v300/martini_v3.0.0_ions_v1.itp"
+#include "files/martini_v300/martini_v3.0.0_solvents_v1.itp"
+#include "files/martini_v300/martini_v3.0.0_phospholipids_v1.itp"
+#include "files/martini_v300/martini_v3.0_phosphoinositides_v1.0.itp"
+#include "files/martini_v300/arachidonic_acid_v1.0.bartender.itp"
+#include "files/martini_v300/stearic_acid_v1.0.bartender.itp"
+#include "files/martini_v300/martini_v3.0_plasmalogen.itp"
+#include "files/martini_v300/martini_v3.0_sterols_v1.0.itp"
+#include "files/martini_v300/martini_v3.0_SM.itp"
+
+#include "protein.itp"
+
+
+[ system ]
+; name
+Protein in INSANE! Membrane UpperLeaflet>CHOL:PXSM:PNSM:DPSM:PAPC:PIPC:POPC:AAD=53.8:6.6:7.7:9.9:2.3:10.0:4.5:5.0 LowerLeaflet>CHOL:OAPE:PAPS:PRPE:PIPC:POPC:AAD:SAP2=19.8:20.1:20.6:12.5:13.0:4.0:5.0:5.0
+
+[ molecules ]
+; name  number
+Protein	1
+CHOL           594
+PXSM            72
+PNSM            85
+DPSM           109
+PAPC            25
+PIPC           110
+POPC            49
+AAD             55
+CHOL           157
+OAPE           160
+PAPS           164
+PRPE            99
+PIPC           103
+POPC            31
+AAD             39
+SAP2            39
+W           49928
+NA               380
+NA             554
+CL             554
+
+CA             4
