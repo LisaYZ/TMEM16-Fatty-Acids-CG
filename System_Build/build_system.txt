@@ -1,0 +1,39 @@
+python3 system_setup.py -p Jia_et_al_2021_5oyb.pdb -o builds/POPC_AA_5_percent/REP1 --calcium-mode bonded \
+    -x 22 -y 22 -z 18 -s 0.15 -asym 0 \
+    -up POPC:19 AAD:1 \
+    -lw POPC:19 AAD:1
+
+python3 system_setup.py -p Jia_et_al_2021_5oyb.pdb -o builds/POPC_SA_5_percent/REP1 --calcium-mode bonded \
+    -x 22 -y 22 -z 18 -s 0.15 -asym 0 \
+    -up POPC:19 STA:1 \
+    -lw POPC:19 STA:1
+
+python3 system_setup.py -p Jia_et_al_2021_5oyb.pdb -o builds/POPC_AA_5_percent_PIP2_1_percent/REP1 --calcium-mode bonded \
+    -x 22 -y 22 -z 18 -s 0.15 -asym 0 \
+    -up POPC:19 AAD:1 \
+    -lw POPC:94 AAD:4.8 SAP2:1.2
+
+python3 system_setup.py -p Jia_et_al_2021_5oyb.pdb -o builds/POPC_AA_5_percent_PIP2_5_percent/REP1 --calcium-mode bonded \
+    -x 22 -y 22 -z 18 -s 0.15 -asym 0 \
+    -up POPC:95 AAD:5 \
+    -lw POPC:85 SAP2:10 AAD:5
+
+python3 system_setup.py -p Jia_et_al_2021_5oyb.pdb -o builds/CYTO_AA_5_percent/REP1 --calcium-mode free \
+    -x 26.5 -y 26.5 -z 14 -s 0.15 -asym -280 \
+    -up CHOL:53.8 PXSM:6.6 PNSM:7.7 DPSM:9.9 PAPC:2.3 PIPC:10 POPC:4.5 AAD:5 \
+    -lw CHOL:19.8 OAPE:21.1 PAPS:22.6 PRPE:12.5 PIPC:14 POPC:5 AAD:5
+
+python3 system_setup.py -p Jia_et_al_2021_5oyb.pdb -o builds/CYTO_SA_5_percent/REP1 --calcium-mode free \
+    -x 26.5 -y 26.5 -z 14 -s 0.15 -asym -280 \
+    -up CHOL:53.8 PXSM:6.6 PNSM:7.7 DPSM:9.9 PAPC:2.3 PIPC:10 POPC:4.5 STA:5 \
+    -lw CHOL:19.8 OAPE:21.1 PAPS:22.6 PRPE:12.5 PIPC:14 POPC:5 STA:5
+
+python3 system_setup.py -p Jia_et_al_2021_5oyb.pdb -o builds/CYTO_AA_5_percent_PIP2_1_percent/REP1 --calcium-mode free \
+    -x 26.5 -y 26.5 -z 14 -s 0.15 -asym -280 \
+    -up CHOL:53.8 PXSM:6.6 PNSM:7.7 DPSM:9.9 PAPC:2.3 PIPC:10 POPC:4.5 AAD:5 \
+    -lw CHOL:19.8 OAPE:20.1 PAPS:21.6 PRPE:12.5 PIPC:14 POPC:5 AAD:5 SAP2:2
+
+python3 system_setup.py -p Jia_et_al_2021_5oyb.pdb -o builds/CYTO_AA_5_percent_PIP2_5_percent/REP1 --calcium-mode free \
+    -x 26.5 -y 26.5 -z 14 -s 0.15 -asym -280 \
+    -up CHOL:53.8 PXSM:6.6 PNSM:7.7 DPSM:9.9 PAPC:2.3 PIPC:10 POPC:4.5 AAD:5 \
+    -lw CHOL:19.8 OAPE:20.1 PAPS:20.6 PRPE:12.5 PIPC:13 POPC:4 AAD:5 SAP2:5
