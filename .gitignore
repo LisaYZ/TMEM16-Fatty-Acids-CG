@@ -14,3 +14,8 @@ __pycache__/
 .DS_Store
 
 !simulation_data/*/REP*/prod.tpr
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
