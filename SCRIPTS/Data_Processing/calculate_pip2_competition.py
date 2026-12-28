@@ -12,8 +12,7 @@ DISTANCE_MATRIX = {
     "Cyto+": [os.path.join(DISTANCE_MATRIX_DIR, "AA_all_residues_CYTO_20261220", f"CYTO_{p}pct_REP{r}.npy") for p in (0, 1, 5) for r in range(1,4)]
 }
 SITE_RESIDS = {
-    "site 1": [432, 435, 439, 612, 616, 346, 350, 354, 1490, 1493, 1487, 421, 429]
-,
+    "site 1": [441, 560],  # S592, G711 (Jia 5OYB), same protomer
     "site 2":  [163, 164, 162, 160, 159, 158, 183, 180, 586, 587]
 ,
     "site 3": [454, 629, 637, 690, 713]
